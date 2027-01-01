@@ -3,4 +3,5 @@ __pycache__/
 *.pyc
 .DS_Store
 data/processed/*.json
+data/processed/*.jsonl
 .env
