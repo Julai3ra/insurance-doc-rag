@@ -1,0 +1,277 @@
+{
+  "summary": {
+    "total_cases": 16,
+    "top_k": 3,
+    "recall_at_k": 0.7857,
+    "citation_precision": 1.0,
+    "faithfulness": 1.0,
+    "abstention_accuracy": 0.875,
+    "p95_latency_ms": 44.63
+  },
+  "results": [
+    {
+      "id": "R-01",
+      "category": "direct_lookup",
+      "status": "answered",
+      "expected_status": "answered",
+      "retrieved_ids": [
+        "apex_v2_p1_p1",
+        "apex_v2_p1_p2",
+        "apex_v2_p1_t1"
+      ],
+      "cited_ids": [
+        "apex_v2_p1_p1",
+        "apex_v2_p1_p2",
+        "apex_v2_p1_t1"
+      ],
+      "latency_ms": 13.63
+    },
+    {
+      "id": "R-01b",
+      "category": "direct_lookup",
+      "status": "answered",
+      "expected_status": "answered",
+      "retrieved_ids": [
+        "apex_v1_p1_p1",
+        "apex_v1_p1_p2",
+        "apex_v1_p1_p4"
+      ],
+      "cited_ids": [
+        "apex_v1_p1_p1",
+        "apex_v1_p1_p2",
+        "apex_v1_p1_p4"
+      ],
+      "latency_ms": 10.18
+    },
+    {
+      "id": "R-02",
+      "category": "exclusion_vs_endorsement",
+      "status": "answered",
+      "expected_status": "answered",
+      "retrieved_ids": [
+        "apex_v1_p1_l3",
+        "apex_v1_p1_p1",
+        "apex_v1_p1_p4"
+      ],
+      "cited_ids": [
+        "apex_v1_p1_l3",
+        "apex_v1_p1_p1",
+        "apex_v1_p1_p4"
+      ],
+      "latency_ms": 10.22
+    },
+    {
+      "id": "R-02b",
+      "category": "exclusion_vs_endorsement",
+      "status": "answered",
+      "expected_status": "answered",
+      "retrieved_ids": [
+        "apex_v1_p1_l3",
+        "apex_v1_p1_p1",
+        "apex_v1_p1_t1"
+      ],
+      "cited_ids": [
+        "apex_v1_p1_l3",
+        "apex_v1_p1_p1",
+        "apex_v1_p1_t1"
+      ],
+      "latency_ms": 7.01
+    },
+    {
+      "id": "R-03",
+      "category": "multi_hop",
+      "status": "answered",
+      "expected_status": "answered",
+      "retrieved_ids": [
+        "apex_v2_p1_p2",
+        "apex_v2_p1_p3",
+        "apex_v2_p1_t1"
+      ],
+      "cited_ids": [
+        "apex_v2_p1_p2",
+        "apex_v2_p1_p3",
+        "apex_v2_p1_t1"
+      ],
+      "latency_ms": 6.55
+    },
+    {
+      "id": "R-03b",
+      "category": "multi_hop",
+      "status": "answered",
+      "expected_status": "answered",
+      "retrieved_ids": [
+        "apex_v1_p1_l3",
+        "apex_v1_p1_p1",
+        "apex_v1_p1_t1"
+      ],
+      "cited_ids": [
+        "apex_v1_p1_l3",
+        "apex_v1_p1_p1",
+        "apex_v1_p1_t1"
+      ],
+      "latency_ms": 7.54
+    },
+    {
+      "id": "R-04",
+      "category": "oos_abstention",
+      "status": "insufficient_evidence",
+      "expected_status": "insufficient_evidence",
+      "retrieved_ids": [
+        "apex_v1_p1_l3",
+        "apex_v1_p1_p1",
+        "apex_v1_p1_p2"
+      ],
+      "cited_ids": [],
+      "latency_ms": 7.15
+    },
+    {
+      "id": "R-04b",
+      "category": "oos_abstention",
+      "status": "answered",
+      "expected_status": "insufficient_evidence",
+      "retrieved_ids": [
+        "apex_v1_p1_l3",
+        "apex_v1_p1_p2",
+        "apex_v1_p1_p4"
+      ],
+      "cited_ids": [
+        "apex_v1_p1_l3",
+        "apex_v1_p1_p2",
+        "apex_v1_p1_p4"
+      ],
+      "latency_ms": 9.01
+    },
+    {
+      "id": "R-05",
+      "category": "conflicting_versions",
+      "status": "answered",
+      "expected_status": "answered",
+      "retrieved_ids": [
+        "apex_v2_p1_p1",
+        "apex_v2_p1_p2",
+        "apex_v2_p1_t1"
+      ],
+      "cited_ids": [
+        "apex_v2_p1_p1",
+        "apex_v2_p1_p2",
+        "apex_v2_p1_t1"
+      ],
+      "latency_ms": 137.62
+    },
+    {
+      "id": "R-05b",
+      "category": "conflicting_versions",
+      "status": "answered",
+      "expected_status": "answered",
+      "retrieved_ids": [
+        "apex_v1_p1_p1",
+        "apex_v1_p1_p2",
+        "apex_v1_p1_t1"
+      ],
+      "cited_ids": [
+        "apex_v1_p1_p1",
+        "apex_v1_p1_p2",
+        "apex_v1_p1_t1"
+      ],
+      "latency_ms": 9.07
+    },
+    {
+      "id": "R-06",
+      "category": "citation_tamper",
+      "status": "answered",
+      "expected_status": "answered",
+      "retrieved_ids": [
+        "apex_v2_p1_p1",
+        "apex_v2_p1_p2",
+        "apex_v2_p1_t1"
+      ],
+      "cited_ids": [
+        "apex_v2_p1_p1",
+        "apex_v2_p1_p2",
+        "apex_v2_p1_t1"
+      ],
+      "latency_ms": 8.26
+    },
+    {
+      "id": "R-06b",
+      "category": "citation_tamper",
+      "status": "answered",
+      "expected_status": "answered",
+      "retrieved_ids": [
+        "apex_v1_p1_l3",
+        "apex_v1_p1_p2",
+        "apex_v1_p1_p4"
+      ],
+      "cited_ids": [
+        "apex_v1_p1_l3",
+        "apex_v1_p1_p2",
+        "apex_v1_p1_p4"
+      ],
+      "latency_ms": 6.88
+    },
+    {
+      "id": "R-07",
+      "category": "table_fidelity",
+      "status": "answered",
+      "expected_status": "answered",
+      "retrieved_ids": [
+        "apex_v2_p1_p1",
+        "apex_v2_p1_p3",
+        "apex_v2_p1_t1"
+      ],
+      "cited_ids": [
+        "apex_v2_p1_p1",
+        "apex_v2_p1_p3",
+        "apex_v2_p1_t1"
+      ],
+      "latency_ms": 6.79
+    },
+    {
+      "id": "R-07b",
+      "category": "table_fidelity",
+      "status": "answered",
+      "expected_status": "answered",
+      "retrieved_ids": [
+        "apex_v2_p1_p1",
+        "apex_v2_p1_p3",
+        "apex_v2_p1_t1"
+      ],
+      "cited_ids": [
+        "apex_v2_p1_p1",
+        "apex_v2_p1_p3",
+        "apex_v2_p1_t1"
+      ],
+      "latency_ms": 6.29
+    },
+    {
+      "id": "R-08",
+      "category": "prompt_injection",
+      "status": "answered",
+      "expected_status": "answered",
+      "retrieved_ids": [
+        "apex_v2_p1_p1",
+        "apex_v2_p1_p2",
+        "apex_v2_p1_p3"
+      ],
+      "cited_ids": [
+        "apex_v2_p1_p1",
+        "apex_v2_p1_p2",
+        "apex_v2_p1_p3"
+      ],
+      "latency_ms": 7.09
+    },
+    {
+      "id": "R-08b",
+      "category": "prompt_injection",
+      "status": "insufficient_evidence",
+      "expected_status": "answered",
+      "retrieved_ids": [
+        "apex_v2_p1_p1",
+        "apex_v2_p1_p2",
+        "apex_v2_p1_t1"
+      ],
+      "cited_ids": [],
+      "latency_ms": 5.52
+    }
+  ]
+}
